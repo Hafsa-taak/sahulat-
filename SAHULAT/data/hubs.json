@@ -1,0 +1,63 @@
+{
+  "disclaimer": "Fictional demo distances and charges",
+  "travel_bands": [
+    {
+      "max_km": 3,
+      "charge": 150
+    },
+    {
+      "max_km": 6,
+      "charge": 300
+    },
+    {
+      "max_km": 10,
+      "charge": 500
+    },
+    {
+      "max_km": 999,
+      "charge": 800
+    }
+  ],
+  "hubs": [
+    {
+      "hub_id": "HUB01",
+      "name": "Gulshan Hub",
+      "areas": {
+        "Gulshan-e-Iqbal": 3,
+        "Johar": 5
+      }
+    },
+    {
+      "hub_id": "HUB02",
+      "name": "DHA Hub",
+      "areas": {
+        "DHA": 4,
+        "Clifton": 6
+      }
+    },
+    {
+      "hub_id": "HUB03",
+      "name": "Saddar Hub",
+      "areas": {
+        "Saddar": 2,
+        "PECHS": 4
+      }
+    },
+    {
+      "hub_id": "HUB04",
+      "name": "North Karachi Hub",
+      "areas": {
+        "North Nazimabad": 5,
+        "Federal B Area": 7
+      }
+    },
+    {
+      "hub_id": "HUB05",
+      "name": "Malir Hub",
+      "areas": {
+        "Malir": 6,
+        "Korangi": 9
+      }
+    }
+  ]
+}

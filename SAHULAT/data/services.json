@@ -1,0 +1,75 @@
+{
+  "disclaimer": "Hypothetical demo rates",
+  "extra_options": {
+    "Urgent Service": 500,
+    "Extra Helper": 600,
+    "Materials Pickup": 300,
+    "Special Equipment": 400,
+    "Post-work Cleanup": 250
+  },
+  "services": [
+    {
+      "service_id": "S01",
+      "name": "Plumbing",
+      "description": "Leak repair, tap and pipe fitting, drain unblocking",
+      "image": "assets/services/plumbing.png",
+      "hourly_rate": 800
+    },
+    {
+      "service_id": "S02",
+      "name": "Electrical",
+      "description": "Wiring faults, switches, fans and lighting installation",
+      "image": "assets/services/electrical.png",
+      "hourly_rate": 900
+    },
+    {
+      "service_id": "S03",
+      "name": "Home Cleaning",
+      "description": "Deep cleaning of rooms, kitchens and bathrooms",
+      "image": "assets/services/cleaning.png",
+      "hourly_rate": 600
+    },
+    {
+      "service_id": "S04",
+      "name": "Appliance Repair",
+      "description": "AC, refrigerator, washing machine and oven repair",
+      "image": "assets/services/appliance.png",
+      "hourly_rate": 1000
+    },
+    {
+      "service_id": "S05",
+      "name": "Carpentry",
+      "description": "Furniture repair, doors, shelves and fittings",
+      "image": "assets/services/carpentry.png",
+      "hourly_rate": 900
+    },
+    {
+      "service_id": "S06",
+      "name": "Painting",
+      "description": "Interior and exterior wall painting and touch-ups",
+      "image": "assets/services/painting.png",
+      "hourly_rate": 700
+    },
+    {
+      "service_id": "S07",
+      "name": "Home Tutoring",
+      "description": "One-to-one tutoring at home for school students",
+      "image": "assets/services/tutoring.png",
+      "hourly_rate": 1000
+    },
+    {
+      "service_id": "S08",
+      "name": "Home Healthcare",
+      "description": "Basic nursing assistance and elderly care visits",
+      "image": "assets/services/healthcare.png",
+      "hourly_rate": 1500
+    },
+    {
+      "service_id": "S09",
+      "name": "Moving Services",
+      "description": "Packing, loading and shifting household items",
+      "image": "assets/services/moving.png",
+      "hourly_rate": 1200
+    }
+  ]
+}

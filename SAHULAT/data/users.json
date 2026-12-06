@@ -1,0 +1,20 @@
+[
+  {
+    "user_id": "U0001",
+    "full_name": "Ayesha Khan",
+    "email": "demo@example.com",
+    "phone": "03001234567",
+    "area": "Gulshan-e-Iqbal",
+    "password_hash": "4f2489e8a1e33132b556763141dac317$29844dad2fd8a4f4eed5f6af73fe7176b951182773908d96a77881d4a82f63ff",
+    "created_at": "2026-12-05T10:30:00"
+  },
+  {
+    "user_id": "U0002",
+    "full_name": "aisha",
+    "email": "aisha@gmail.com",
+    "phone": "03163174319",
+    "area": "DHA",
+    "password_hash": "5471fc00aef72016ca880ca2b581021c$5702db90254b76d2fa78579ab6386500bfbdd1e7727a3024b4d7768e35663425",
+    "created_at": "2026-12-06T12:50:36"
+  }
+]
